@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* En la v4, extendemos el tema directamente en el CSS en lugar del tailwind.config.js */
+@theme {
+  --color-nexus-dark: #0f172a;
+  --color-nexus-primary: #3b82f6;
+  --color-nexus-accent: #10b981;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}

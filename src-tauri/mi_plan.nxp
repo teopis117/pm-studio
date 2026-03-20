@@ -1,0 +1,24 @@
+[
+  {
+    "id": "A",
+    "name": "Requisitos",
+    "duration": 3,
+    "dependencies": []
+  },
+  {
+    "id": "B",
+    "name": "Diseño DB",
+    "duration": 4,
+    "dependencies": [
+      "A"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "ccc",
+    "duration": 4,
+    "dependencies": [
+      "B"
+    ]
+  }
+]
